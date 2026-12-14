@@ -1,0 +1,6 @@
+SYNTHETIC ROLE-PLAY TRANSCRIPT — replace with a real recording transcript before submission.
+Client: We operate a small class directory. We want instructors to publish class listings with title, description, location, schedule, and capacity.
+Client: Visitors should search classes by date and location. They can send an enquiry, but online payments are not part of this phase.
+Client: An administrator must approve new instructor accounts and class listings.
+Client: We need an email notification when a new enquiry arrives. We do not have a preferred email provider yet.
+Client: The site must work on mobile. We need a first version in about six weeks, but we are open to your recommendation.

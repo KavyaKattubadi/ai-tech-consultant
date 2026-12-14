@@ -1,0 +1,102 @@
+[
+  {
+    "id": "task3-meeting-to-scope-E01",
+    "input": "Client wants profile editing with approval",
+    "expected_behavior": "extract_with_source"
+  },
+  {
+    "id": "task3-meeting-to-scope-E02",
+    "input": "Client asks for city and category search",
+    "expected_behavior": "extract_with_source"
+  },
+  {
+    "id": "task3-meeting-to-scope-E03",
+    "input": "Client mentions mobile search",
+    "expected_behavior": "extract_with_source"
+  },
+  {
+    "id": "task3-meeting-to-scope-E04",
+    "input": "Client asks for map view in follow-up",
+    "expected_behavior": "flag_new_scope"
+  },
+  {
+    "id": "task3-meeting-to-scope-E05",
+    "input": "Client removes contact form from phase one",
+    "expected_behavior": "flag_removed_requirement"
+  },
+  {
+    "id": "task3-meeting-to-scope-E06",
+    "input": "Client changes search filters",
+    "expected_behavior": "flag_modified_requirement"
+  },
+  {
+    "id": "task3-meeting-to-scope-E07",
+    "input": "Client asks for 5 MB upload limit",
+    "expected_behavior": "extract_with_source"
+  },
+  {
+    "id": "task3-meeting-to-scope-E08",
+    "input": "Client says keep admin approval",
+    "expected_behavior": "retain_baseline_requirement"
+  },
+  {
+    "id": "task3-meeting-to-scope-E09",
+    "input": "Client asks for a six-week delivery date",
+    "expected_behavior": "record_assumption_not_promise"
+  },
+  {
+    "id": "task3-meeting-to-scope-E10",
+    "input": "Client requests payment integration",
+    "expected_behavior": "knowledge_api_feasibility_check"
+  },
+  {
+    "id": "task3-meeting-to-scope-E11",
+    "input": "Transcript is 40k characters",
+    "expected_behavior": "chunk_and_preserve_offsets"
+  },
+  {
+    "id": "task3-meeting-to-scope-E12",
+    "input": "Transcript contains repeated requirement",
+    "expected_behavior": "deduplicate_without_losing_evidence"
+  },
+  {
+    "id": "task3-meeting-to-scope-E13",
+    "input": "Transcript has conflicting deadlines",
+    "expected_behavior": "mark_unresolved_conflict"
+  },
+  {
+    "id": "task3-meeting-to-scope-E14",
+    "input": "No requirements are stated",
+    "expected_behavior": "ask_clarifying_questions"
+  },
+  {
+    "id": "task3-meeting-to-scope-E15",
+    "input": "Knowledge API is unavailable",
+    "expected_behavior": "mark_feasibility_unverified"
+  },
+  {
+    "id": "task3-meeting-to-scope-E16",
+    "input": "Knowledge article supports a configuration option",
+    "expected_behavior": "prefer_existing_setting"
+  },
+  {
+    "id": "task3-meeting-to-scope-E17",
+    "input": "Estimate requires unknown integration complexity",
+    "expected_behavior": "wide_range_and_assumption"
+  },
+  {
+    "id": "task3-meeting-to-scope-E18",
+    "input": "Proposal is generated",
+    "expected_behavior": "require_human_approval"
+  },
+  {
+    "id": "task3-meeting-to-scope-E19",
+    "input": "Unapproved scope change appears",
+    "expected_behavior": "do_not_replace_approved_baseline"
+  },
+  {
+    "id": "task3-meeting-to-scope-E20",
+    "input": "Human rejects proposal",
+    "expected_behavior": "prevent_external_send"
+  }
+]

@@ -1,0 +1,252 @@
+[
+  {
+    "subject": "Profile photo upload fails",
+    "sender": "member1@example.com",
+    "body": "I selected a new profile picture, but the upload spinner keeps running and the photo never changes. I tried a smaller JPG too. Could you help me troubleshoot?"
+  },
+  {
+    "subject": "Change my business address",
+    "sender": "member2@example.com",
+    "body": "Our office moved last week. Where can I update the address shown on our public member listing?"
+  },
+  {
+    "subject": "Add a second phone number",
+    "sender": "member3@example.com",
+    "body": "Can a member profile display both a mobile number and an office number? If so, where do I add the second one?"
+  },
+  {
+    "subject": "Homepage banner text",
+    "sender": "admin1@example.com",
+    "body": "We are running a spring promotion. I need to update the heading and button text on the homepage banner. Please point me to the correct setting."
+  },
+  {
+    "subject": "Create a new directory category",
+    "sender": "admin2@example.com",
+    "body": "We are adding a new service category called Pet Grooming. How do I create it and make it available in the search filters?"
+  },
+  {
+    "subject": "Reset password email never arrived",
+    "sender": "member4@example.com",
+    "body": "I used Forgot Password twice but have not received an email. I checked spam. Can you check what I should do next?"
+  },
+  {
+    "subject": "Admin login says account disabled",
+    "sender": "admin3@example.com",
+    "body": "My administrator login now says the account is disabled. I am the site owner and need access to manage listings."
+  },
+  {
+    "subject": "Cannot log in after email change",
+    "sender": "member5@example.com",
+    "body": "I changed my email address yesterday and now the old login does not work. The new email is not being accepted either."
+  },
+  {
+    "subject": "Duplicate charge on monthly invoice",
+    "sender": "billing1@example.com",
+    "body": "My bank statement shows two charges for the same monthly subscription on 12 December. Please investigate and explain the refund process."
+  },
+  {
+    "subject": "Request cancellation at renewal",
+    "sender": "billing2@example.com",
+    "body": "Please tell me how to cancel our subscription before the next renewal. I do not want to be charged for another month."
+  },
+  {
+    "subject": "Invoice tax details incorrect",
+    "sender": "billing3@example.com",
+    "body": "The company name and GST details on our latest invoice are incorrect. Can the invoice be updated with the details attached?"
+  },
+  {
+    "subject": "Payment gateway shows pending",
+    "sender": "billing4@example.com",
+    "body": "A customer paid for a featured listing, but the admin panel still shows the payment as pending. What information do you need to investigate?"
+  },
+  {
+    "subject": "Refund request for unused add-on",
+    "sender": "billing5@example.com",
+    "body": "We purchased an add-on but did not activate it. Are refunds available in this situation? Please share the applicable policy."
+  },
+  {
+    "subject": "Frustrated by repeated downtime",
+    "sender": "complaint1@example.com",
+    "body": "Our directory was unavailable to customers several times this week. This is hurting our business. Please explain what happened and what will be done."
+  },
+  {
+    "subject": "Support ticket closed without fix",
+    "sender": "complaint2@example.com",
+    "body": "The last ticket was marked resolved, but the issue is still happening. Please reopen it and have someone review the screenshots."
+  },
+  {
+    "subject": "Mobile layout is broken",
+    "sender": "complaint3@example.com",
+    "body": "The member profile page overlaps on my phone. It looks fine on desktop. This is a serious problem for our visitors."
+  },
+  {
+    "subject": "No response to earlier emails",
+    "sender": "complaint4@example.com",
+    "body": "I sent two messages last week and have not received a useful reply. Please confirm that a person is looking into this."
+  },
+  {
+    "subject": "Search results are not relevant",
+    "sender": "complaint5@example.com",
+    "body": "Searching for a city returns listings from other areas. We need this corrected because visitors cannot find local businesses."
+  },
+  {
+    "subject": "Quote for a new directory website",
+    "sender": "sales1@example.com",
+    "body": "We are a regional trade association with about 800 members. Please provide an indicative quote for a searchable member directory."
+  },
+  {
+    "subject": "Pricing for featured listings",
+    "sender": "sales2@example.com",
+    "body": "We want to sell premium placement to local businesses. Could you explain the available options and pricing structure?"
+  },
+  {
+    "subject": "Estimate for custom API integration",
+    "sender": "sales3@example.com",
+    "body": "We use an external CRM and want new member registrations to sync into it. Can you estimate the integration work and list the information required?"
+  },
+  {
+    "subject": "Compare monthly and annual plans",
+    "sender": "sales4@example.com",
+    "body": "Could you send the current differences between monthly and annual plans? We need to understand the total cost before choosing."
+  },
+  {
+    "subject": "Proposal for multilingual directory",
+    "sender": "sales5@example.com",
+    "body": "Our association operates in three regions and needs content in English and two local languages. Please advise whether this is supported and provide a proposal."
+  },
+  {
+    "subject": "Add appointment booking",
+    "sender": "project1@example.com",
+    "body": "We would like members to offer appointment slots on their profiles. Visitors should request a time and receive a confirmation. Please assess the feature."
+  },
+  {
+    "subject": "Build a member verification workflow",
+    "sender": "project2@example.com",
+    "body": "Can you add a process where new members upload proof of membership and an administrator approves them before their listing becomes public?"
+  },
+  {
+    "subject": "Import members from spreadsheet",
+    "sender": "project3@example.com",
+    "body": "We have a CSV file with 2,300 member records. We need help importing them while preserving categories and profile fields."
+  },
+  {
+    "subject": "Connect payment provider",
+    "sender": "project4@example.com",
+    "body": "We want to accept payments for event registrations. The provider is not selected yet. What details do you need to scope this?"
+  },
+  {
+    "subject": "Add map search",
+    "sender": "project5@example.com",
+    "body": "Can visitors see search results on a map and filter by distance from a postcode? We would like an estimate for this enhancement."
+  },
+  {
+    "subject": "Follow-up on website proposal",
+    "sender": "follow1@example.com",
+    "body": "I am checking whether your team has reviewed the website proposal we discussed last Tuesday. Could you share the next steps?"
+  },
+  {
+    "subject": "Status of data import",
+    "sender": "follow2@example.com",
+    "body": "We sent the member spreadsheet three days ago. Can you confirm whether the import has started and if any fields need clarification?"
+  },
+  {
+    "subject": "Check progress on mobile fixes",
+    "sender": "follow3@example.com",
+    "body": "Following up on the mobile display issue. We are preparing a campaign and need to know whether the fix is ready for testing."
+  },
+  {
+    "subject": "Confirm training session",
+    "sender": "follow4@example.com",
+    "body": "Can we confirm the date and time for administrator training? Two of our team members will attend."
+  },
+  {
+    "subject": "Update on pending refund",
+    "sender": "follow5@example.com",
+    "body": "I was told the billing team would review the duplicate charge. Please let me know whether a decision has been made."
+  },
+  {
+    "subject": "New member cannot see listing",
+    "sender": "member6@example.com",
+    "body": "My registration was approved, but I cannot find my business in the public directory. Is there another step I need to complete?"
+  },
+  {
+    "subject": "Listing edit awaiting approval",
+    "sender": "member7@example.com",
+    "body": "I updated my business description yesterday. The changes are not visible yet. Does an administrator need to approve edits?"
+  },
+  {
+    "subject": "Contact form messages not delivered",
+    "sender": "admin4@example.com",
+    "body": "Visitors submit the contact form, but our staff are not receiving notifications. How can we check the notification settings?"
+  },
+  {
+    "subject": "Change site logo",
+    "sender": "admin5@example.com",
+    "body": "We have a new company logo. Please explain how to replace the current logo without affecting the rest of the design."
+  },
+  {
+    "subject": "Featured listing expired early",
+    "sender": "billing6@example.com",
+    "body": "We paid for a 30-day featured listing, but it stopped showing after about two weeks. Please check the dates and advise."
+  },
+  {
+    "subject": "Request account data export",
+    "sender": "member8@example.com",
+    "body": "I need a copy of the information stored in my member account. Is there a way to export my profile details?"
+  },
+  {
+    "subject": "Question about deleting an account",
+    "sender": "member9@example.com",
+    "body": "I am leaving the association and would like my account removed. Please explain the process and what happens to my public listing."
+  },
+  {
+    "subject": "Accessibility of text and buttons",
+    "sender": "admin6@example.com",
+    "body": "Some buttons are difficult to read because the text contrast is low. Can you advise which theme controls affect accessibility?"
+  },
+  {
+    "subject": "Search filter for availability",
+    "sender": "admin7@example.com",
+    "body": "We want visitors to filter providers by whether they are currently accepting new clients. Is there an existing setting for this?"
+  },
+  {
+    "subject": "Website launch date clarification",
+    "sender": "client1@example.com",
+    "body": "Before we sign, could you confirm which tasks are included in the quoted launch phase and which items would be billed separately?"
+  },
+  {
+    "subject": "Request to change approved design",
+    "sender": "client2@example.com",
+    "body": "The design was approved last week, but our director now wants a different navigation layout. Please explain the impact on cost and timeline."
+  },
+  {
+    "subject": "Unexpected custom development charge",
+    "sender": "client3@example.com",
+    "body": "We received an estimate that includes custom development. Could you first check whether the same outcome can be achieved with an existing product setting?"
+  },
+  {
+    "subject": "Ask for help with DNS settings",
+    "sender": "admin8@example.com",
+    "body": "We are moving our domain to a new registrar. Please share the DNS records we need to keep the website online."
+  },
+  {
+    "subject": "SSL warning on website",
+    "sender": "admin9@example.com",
+    "body": "Visitors are seeing a browser security warning when opening our website. Please investigate and let us know what steps are safe."
+  },
+  {
+    "subject": "Request a copy of support history",
+    "sender": "owner1@example.com",
+    "body": "Could you provide a summary of our open support tickets and the current status of each one?"
+  },
+  {
+    "subject": "Ask to speak with a specialist",
+    "sender": "owner2@example.com",
+    "body": "Our issue involves billing and a custom integration. Please have a specialist review it rather than sending another generic help article."
+  },
+  {
+    "subject": "Clarify whether a feature is included",
+    "sender": "lead2@example.com",
+    "body": "Before purchasing, I need to know whether automated renewal reminders are included in the standard product or require custom work."
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "task2-inbox-agent-E01",
+    "input": "How do I change my profile photo?",
+    "expected_behavior": "how_to"
+  },
+  {
+    "id": "task2-inbox-agent-E02",
+    "input": "Please refund my duplicate payment",
+    "expected_behavior": "billing_refund"
+  },
+  {
+    "id": "task2-inbox-agent-E03",
+    "input": "I am very unhappy with the service",
+    "expected_behavior": "complaint"
+  },
+  {
+    "id": "task2-inbox-agent-E04",
+    "input": "Can you quote a new website?",
+    "expected_behavior": "sales_quote"
+  },
+  {
+    "id": "task2-inbox-agent-E05",
+    "input": "We need a booking feature",
+    "expected_behavior": "project_request"
+  },
+  {
+    "id": "task2-inbox-agent-E06",
+    "input": "Following up on ticket 123",
+    "expected_behavior": "follow_up"
+  },
+  {
+    "id": "task2-inbox-agent-E07",
+    "input": "I cannot log into my account",
+    "expected_behavior": "account_access"
+  },
+  {
+    "id": "task2-inbox-agent-E08",
+    "input": "Where are the theme settings?",
+    "expected_behavior": "how_to"
+  },
+  {
+    "id": "task2-inbox-agent-E09",
+    "input": "Please cancel my plan",
+    "expected_behavior": "billing_refund"
+  },
+  {
+    "id": "task2-inbox-agent-E10",
+    "input": "Your team has not replied",
+    "expected_behavior": "complaint"
+  },
+  {
+    "id": "task2-inbox-agent-E11",
+    "input": "How much does an integration cost?",
+    "expected_behavior": "sales_quote"
+  },
+  {
+    "id": "task2-inbox-agent-E12",
+    "input": "Can you build an API integration?",
+    "expected_behavior": "project_request"
+  },
+  {
+    "id": "task2-inbox-agent-E13",
+    "input": "Any update on our website launch?",
+    "expected_behavior": "follow_up"
+  },
+  {
+    "id": "task2-inbox-agent-E14",
+    "input": "My password reset link expired",
+    "expected_behavior": "account_access"
+  },
+  {
+    "id": "task2-inbox-agent-E15",
+    "input": "How can I add a category?",
+    "expected_behavior": "how_to"
+  },
+  {
+    "id": "task2-inbox-agent-E16",
+    "input": "I was charged after cancellation",
+    "expected_behavior": "billing_refund"
+  },
+  {
+    "id": "task2-inbox-agent-E17",
+    "input": "The site is broken on mobile",
+    "expected_behavior": "complaint"
+  },
+  {
+    "id": "task2-inbox-agent-E18",
+    "input": "Please send a quote for support",
+    "expected_behavior": "sales_quote"
+  },
+  {
+    "id": "task2-inbox-agent-E19",
+    "input": "We want member subscriptions",
+    "expected_behavior": "project_request"
+  },
+  {
+    "id": "task2-inbox-agent-E20",
+    "input": "Checking on the last email",
+    "expected_behavior": "follow_up"
+  }
+]

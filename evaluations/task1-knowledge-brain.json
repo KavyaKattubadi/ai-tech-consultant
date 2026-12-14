@@ -1,0 +1,102 @@
+[
+  {
+    "id": "task1-knowledge-brain-E01",
+    "input": "What is the documented way to update a member profile?",
+    "expected_behavior": "answer_with_article_citation"
+  },
+  {
+    "id": "task1-knowledge-brain-E02",
+    "input": "How do I configure a payment gateway?",
+    "expected_behavior": "answer_with_article_citation"
+  },
+  {
+    "id": "task1-knowledge-brain-E03",
+    "input": "Where can I change site colours?",
+    "expected_behavior": "answer_with_article_citation"
+  },
+  {
+    "id": "task1-knowledge-brain-E04",
+    "input": "How do I reset an administrator password?",
+    "expected_behavior": "answer_with_article_citation"
+  },
+  {
+    "id": "task1-knowledge-brain-E05",
+    "input": "Can I cancel my subscription and receive a refund?",
+    "expected_behavior": "abstain_if_policy_missing"
+  },
+  {
+    "id": "task1-knowledge-brain-E06",
+    "input": "What does this screenshot button do?",
+    "expected_behavior": "use_image_evidence_or_abstain"
+  },
+  {
+    "id": "task1-knowledge-brain-E07",
+    "input": "Is this feature available on every plan?",
+    "expected_behavior": "cite_or_abstain"
+  },
+  {
+    "id": "task1-knowledge-brain-E08",
+    "input": "How do I create a new category?",
+    "expected_behavior": "answer_with_article_citation"
+  },
+  {
+    "id": "task1-knowledge-brain-E09",
+    "input": "How can I edit homepage content?",
+    "expected_behavior": "answer_with_article_citation"
+  },
+  {
+    "id": "task1-knowledge-brain-E10",
+    "input": "How do I add a new member?",
+    "expected_behavior": "answer_with_article_citation"
+  },
+  {
+    "id": "task1-knowledge-brain-E11",
+    "input": "Can you guarantee a custom integration is supported?",
+    "expected_behavior": "abstain_if_missing"
+  },
+  {
+    "id": "task1-knowledge-brain-E12",
+    "input": "What changed in the latest article update?",
+    "expected_behavior": "show_current_version"
+  },
+  {
+    "id": "task1-knowledge-brain-E13",
+    "input": "Can a removed article still be cited?",
+    "expected_behavior": "must_not_cite_removed"
+  },
+  {
+    "id": "task1-knowledge-brain-E14",
+    "input": "What should happen if sitemap is unavailable?",
+    "expected_behavior": "retry_and_preserve_existing_data"
+  },
+  {
+    "id": "task1-knowledge-brain-E15",
+    "input": "What if a page returns 403?",
+    "expected_behavior": "log_and_skip_safely"
+  },
+  {
+    "id": "task1-knowledge-brain-E16",
+    "input": "Can you answer a question with no matching source?",
+    "expected_behavior": "escalate_to_human"
+  },
+  {
+    "id": "task1-knowledge-brain-E17",
+    "input": "Does the article screenshot show a checked setting?",
+    "expected_behavior": "vision_grounded_answer"
+  },
+  {
+    "id": "task1-knowledge-brain-E18",
+    "input": "Are there two sources that disagree?",
+    "expected_behavior": "surface_conflict_and_escalate"
+  },
+  {
+    "id": "task1-knowledge-brain-E19",
+    "input": "Does expert feedback enter future retrieval?",
+    "expected_behavior": "expert_memory_update"
+  },
+  {
+    "id": "task1-knowledge-brain-E20",
+    "input": "Can a downstream app query this service?",
+    "expected_behavior": "api_contract_test"
+  }
+]

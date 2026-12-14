@@ -1,0 +1,2 @@
+Task 3 evaluation cases are in ../../evaluations/task3-meeting-to-scope.json.
+Run endpoint-level tests after local dependencies are installed and the Knowledge Brain API is available.

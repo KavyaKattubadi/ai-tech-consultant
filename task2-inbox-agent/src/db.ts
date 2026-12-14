@@ -1,0 +1,10 @@
+import Database from 'better-sqlite3';
+import path from 'node:path';
+import fs from 'node:fs';
+const file=process.env.INBOX_DB || 'data/inbox.db'; fs.mkdirSync(path.dirname(file),{recursive:true});
+export const db=new Database(file);
+db.exec(`CREATE TABLE IF NOT EXISTS emails(id INTEGER PRIMARY KEY,subject TEXT,sender TEXT,body TEXT,category TEXT,status TEXT DEFAULT 'new',created_at TEXT DEFAULT CURRENT_TIMESTAMP);
+CREATE TABLE IF NOT EXISTS drafts(id INTEGER PRIMARY KEY,email_id INTEGER,body TEXT,original_body TEXT,knowledge_json TEXT,status TEXT DEFAULT 'pending',created_at TEXT DEFAULT CURRENT_TIMESTAMP);
+CREATE TABLE IF NOT EXISTS feedback(id INTEGER PRIMARY KEY,email_id INTEGER,draft_id INTEGER,action TEXT,original TEXT,final TEXT,category TEXT,created_at TEXT DEFAULT CURRENT_TIMESTAMP);
+CREATE TABLE IF NOT EXISTS autonomy(category TEXT PRIMARY KEY,streak INTEGER DEFAULT 0,enabled INTEGER DEFAULT 0,quality_failures INTEGER DEFAULT 0,updated_at TEXT DEFAULT CURRENT_TIMESTAMP);
+CREATE TABLE IF NOT EXISTS sent(id INTEGER PRIMARY KEY,email_id INTEGER,body TEXT,mode TEXT,created_at TEXT DEFAULT CURRENT_TIMESTAMP);`);

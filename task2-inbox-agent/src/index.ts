@@ -1,0 +1,18 @@
+import 'dotenv/config';
+import express from 'express';
+import cors from 'cors';
+import path from 'node:path';
+import {z} from 'zod';
+import {db} from './db.js';
+import {draftForEmail,reviewDraft} from './agent.js';
+const app=express(); app.use(express.static(path.resolve('public'))); app.use(cors()); app.use(express.json({limit:'1mb'}));
+app.get('/health',(_req,res)=>res.json({status:'ok',service:'inbox-agent'}));
+app.get('/emails',(_req,res)=>res.json(db.prepare('SELECT * FROM emails ORDER BY id').all()));
+app.post('/emails', (req,res)=>{const s=z.object({subject:z.string().min(2),sender:z.string().email(),body:z.string().min(5)}).safeParse(req.body);if(!s.success)return res.status(400).json({error:s.error.flatten()});const r=db.prepare('INSERT INTO emails(subject,sender,body) VALUES(?,?,?)').run(s.data.subject,s.data.sender,s.data.body);res.status(201).json({id:Number(r.lastInsertRowid)});});
+app.post('/emails/:id/draft',async(req,res)=>{try{res.json(await draftForEmail(Number(req.params.id)));}catch(e){res.status(400).json({error:String(e)});}});
+app.get('/drafts',(_req,res)=>res.json(db.prepare('SELECT d.*,e.subject,e.sender,e.category FROM drafts d JOIN emails e ON e.id=d.email_id ORDER BY d.id DESC').all()));
+app.post('/drafts/:id/review',(req,res)=>{const s=z.object({action:z.enum(['send','edit','reject']),finalBody:z.string().optional()}).safeParse(req.body);if(!s.success)return res.status(400).json({error:s.error.flatten()});try{res.json(reviewDraft(Number(req.params.id),s.data.action,s.data.finalBody));}catch(e){res.status(400).json({error:String(e)});}});
+app.get('/autonomy',(_req,res)=>res.json(db.prepare('SELECT * FROM autonomy ORDER BY category').all()));
+app.get('/outbox',(_req,res)=>res.json(db.prepare('SELECT * FROM sent ORDER BY id DESC').all()));
+app.post('/autonomy/:category/revoke',(req,res)=>{db.prepare('INSERT INTO autonomy(category,streak,enabled,quality_failures) VALUES(?,0,0,1) ON CONFLICT(category) DO UPDATE SET streak=0,enabled=0,quality_failures=quality_failures+1').run(req.params.category);res.json({revoked:true});});
+const port=Number(process.env.PORT||3002);app.listen(port,()=>console.log(`Inbox Agent listening on ${port}`));

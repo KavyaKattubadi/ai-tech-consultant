@@ -1,0 +1,11 @@
+SYNTHETIC ROLE-PLAY TRANSCRIPT — replace with a real recording transcript before submission.
+Client: We run a local membership directory and need a better website experience.
+Consultant: What is the biggest problem?
+Client: Members need to update their profile photos and contact details. We want a simple way for them to do that after login.
+Client: We also need visitors to search members by city and category. Mobile search must be easy to use.
+Client: We would like a contact form on each member profile. The form should send the enquiry to the member, not expose their private email address.
+Consultant: Any integrations or payment requirements?
+Client: We may want paid featured listings later, but that is not required for the first release.
+Client: We need an admin review step before a profile goes live. Existing members should not lose their current profile information.
+Consultant: What does success look like?
+Client: A member can update a profile, an admin can approve it, and a visitor can find a member and send an enquiry on a phone.

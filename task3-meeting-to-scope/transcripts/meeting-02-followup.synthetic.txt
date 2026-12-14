@@ -1,0 +1,7 @@
+SYNTHETIC ROLE-PLAY FOLLOW-UP — use the same project ID as meeting 01.
+Client: We reviewed the first scope. Please change the search so visitors can filter by city, category, and availability.
+Client: We also want a map view. That was not discussed in the first meeting, so please price it separately as an additional item.
+Client: We no longer need the profile contact form in phase one. Remove it from the first release.
+Client: Keep the admin approval step. Also, profile photo uploads must be limited to 5 MB.
+Consultant: Does the launch date change?
+Client: No, but please show the estimate impact before we approve anything.
