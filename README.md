@@ -5,7 +5,7 @@ One connected application with a shared Python Knowledge Brain, a TypeScript Inb
 ## Run
 
 1. Install Docker Desktop.
-2. Copy `.env.example` to `.env` and add an Anthropic API key. Replace the crawler contact email with a real contact address.
+2. Copy `.env.example` to `.env`. To enable live Claude-generated answers, configure a valid Anthropic API key with API billing enabled. A regular Claude web subscription does not provide API access. Replace the crawler contact email with a real contact address.
 3. From this folder run: `docker compose up --build`.
 4. Open the Knowledge Brain at `http://localhost:8001/docs`, Inbox Agent at `http://localhost:3002`, and Meeting-to-Scope at `http://localhost:8003/docs`.
 5. Load the 50 sample emails once: `docker compose exec task2 npm run seed`.
